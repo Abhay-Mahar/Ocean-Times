@@ -1,0 +1,212 @@
+/* IMPORT PREMIUM FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;600&family=Anton&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #0b0b0b;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    
+    z-index: 1000;
+}
+
+header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    letter-spacing: 3px;
+    color: rgb(237, 236, 230);
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: rgb(245, 245, 241);
+}
+
+/* HOME SECTION */
+.home {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1518081574645-6fbdc4fb81b0') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home h2 {
+    font-size: 65px;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
+    color: rgb(237, 235, 227);
+    text-shadow: 3px 3px 15px black;
+}
+
+.home p {
+    font-family: 'Pacifico', cursive;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 14px 40px;
+    font-size: 20px;
+    border: 2px solid rgb(165, 215, 196);
+    background: transparent;
+    color: rgb(38, 160, 204);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+/* MAIN SECTION */
+.section {
+    padding: 100px 50px;
+    margin-top: 30px;
+}
+
+.section h2 {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: 'Cinzel', serif;
+    color: rgb(237, 202, 6);
+}
+
+/* SUB HEADINGS */
+.sub {
+    font-size: 32px;
+    margin: 60px 0 25px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgb(214, 185, 22);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* GRID */
+.watch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+}
+
+/* CARD */
+.card {
+    background: #141414;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.4s;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.10);
+}
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 25px rgba(185, 180, 150, 0.35);
+}
+
+/* TITLE UNDER EACH WATCH */
+.card h3 {
+    font-size: 22px;
+    margin-top: 10px;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* CATEGORY-WISE LUXURY STYLING ===================== */
+
+/* VINTAGE */
+.vintage-card {
+    border-color: #c9a86a;
+}
+.vintage-title {
+    color: #d8c19b;
+    border-color: #bfa06e;
+}
+.vintage-card h3 {
+    font-family: 'Cinzel', serif;
+    color: #d8c19b;
+}
+
+/* SPORTS */
+.sports-card {
+    border-color: #00baff;
+    box-shadow: 0 0 15px rgba(0, 186, 255, 0.2);
+}
+.sports-title {
+    color: #00baff;
+    border-color: #00baff;
+}
+.sports-card h3 {
+    font-family: 'Anton', sans-serif;
+    color: #00baff;
+    letter-spacing: 2px;
+}
+
+/* PARTY */
+.party-card {
+    border-color: #ff3ad7;
+    box-shadow: 0 0 15px rgba(255, 58, 215, 0.25);
+}
+.party-title {
+    color: #ff3ad7;
+    border-color: #ff3ad7;
+}
+.party-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #ff3ad7;
+    letter-spacing: 2px;
+}
+
+/* ROYAL */
+.royal-card {
+    border-color: gold;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+.royal-title {
+    color: gold;
+    border-color: gold;
+}
+.royal-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: gold;
+}
